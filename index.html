@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Autos del Valle | Catálogo</title>
+  <link rel="stylesheet" href="styleAutos.css">
+</head>
+<body>
+
+  <header class="menu-arriba">
+    <div class="logo">AUTOMO<span class="texto-rojo">RUIZ</span></div>
+    <nav>
+      <a href="#inicio">Inicio</a>
+      <a href="#catalogo">Catálogo</a>
+      <a href="#contacto">Agendar | Ubicación</a>
+    </nav>
+  </header>
+
+  <section id="inicio" class="portada">
+    <div class="texto-portada">
+      <h1>Encuentra tu próximo auto <span class="texto-rojo">AQUÍ</span></h1>
+      <p>Los mejores en venta de autos usados en oaxaca. Tenemos deportivos, sedanes, hatchbacks y camionetas listos para entrega.</p>
+      <a href="#catalogo" class="btn-rojo">Ver autos</a>
+    </div>
+    <div class="foto-portada">
+      <img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=900&q=80" alt="Auto deportivo">
+    </div>
+  </section>
+
+  <section id="catalogo" class="caja">
+    <h2>Nuestro catálogo</h2>
+
+    <p class="sub">Filtra por el tipo de vehículo que buscas:</p>
+
+    <!-- Botones de categorías -->
+    <div class="botones-filtro">
+      <button type="button" onclick="filtrar('todas')">Todas</button>
+      <button type="button" onclick="filtrar('hatchback')">Hatchback</button>
+      <button type="button" onclick="filtrar('sedan')">Sedán</button>
+      <button type="button" onclick="filtrar('cerrada')">Camioneta cerrada</button>
+      <button type="button" onclick="filtrar('abierta')">Camioneta abierta</button>
+      <button type="button" onclick="filtrar('deportivo')">Deportivo</button>
+    </div>
+
+    <!-- Tarjetas de autos (cada una tiene una clase con su tipo) -->
+    <div class="lista-autos">
+<!-- DEPORTIVOS -->
+      <div class="auto deportivo">
+        <img src="https://images.latamautos.com/thumbs/w/sm/ptx_migration_mexico/122026/4768442/o_o/pt_4768442_1769919113377_59.jpg" alt="Deportivo">
+        <h3>CHEVROLET CAMARO 2020</h3>
+        <span class="etiqueta">Deportivo</span>
+        <p class="precio">$700,000 MXN</p>
+        <p>Motor V8 6.2L, transmisión automática, asientos deportivos.</p>
+        <button type="button" class="btn-negro" onclick="abrirInfo('Camaro z1 2020', 'Deportivo', '$700,000 MXN', 'Motor V8 6.2L supercargado con 650 HP, transmisión automática de 10 velocidades, frenos Brembo y asientos Recaro.')">Ver Información</button>
+      </div>
+
+      <div class="auto deportivo">
+        <img src="https://cdn.auto4export.com/media/2026/06/chevrolet-corvette-6a3f08f49d59f.jpg" alt="Deportivo">
+        <h3>CHEVROLET CORVETTE 2023</h3>
+        <span class="etiqueta">Deportivo</span>
+        <p class="precio">$1,300,000 MXN</p>
+        <p>Motor central V8, techo desmontable y modo pista.</p>
+        <button type="button" class="btn-negro" onclick="abrirInfo('Corvette 2023', 'Deportivo', '$1,300,000 MXN', 'Motor central V8 6.2L, transmisión de doble embrague de 8 velocidades, techo tipo targa desmontable y sonido Bose.')">Ver Información</button>
+      </div>
+
+      <div class="auto deportivo">
+        <img src="https://acroadtrip.blob.core.windows.net/publicaciones-imagenes/Small/ford/mustang/mx/RT_PU_7c6c4eb4cd4d4b129cf059f1d487e9b2.webp" alt="Deportivo">
+        <h3>FORD MUSTANG 2025</h3>
+        <span class="etiqueta">Deportivo</span>
+        <p class="precio">$700,000 MXN</p>
+        <p>Motor Coyote 5.0L, escape activo y tablero digital.</p>
+        <button type="button" class="btn-negro" onclick="abrirInfo('Mustang 2025', 'Deportivo', '$700,000 MXN', 'Motor V8 Coyote 5.0L de 480 HP, pantalla curva digital, modos de manejo seleccionables y rines de 19 pulgadas.')">Ver Información</button>
+      </div>
+
+      <div class="auto deportivo">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSAh-WzH_8bl6CCL0GaQh4iKvlGC3Qri6k55LUQYJt7s4uor3GZNqMaGSPw&s=10" alt="Deportivo">
+        <h3>MAZDA MIATA 2024</h3>
+        <span class="etiqueta">Deportivo</span>
+        <p class="precio">$450,000 MXN</p>
+        <p>Convertible ligero, tracción trasera y manejo ágil.</p>
+        <button type="button" class="btn-negro" onclick="abrirInfo('Miata 2024', 'Deportivo', '450,000 MXN', 'Motor 2.0L Skyactiv-G de 181 HP, tracción trasera, capota retráctil y distribución de peso 50/50 para curvas.')">Ver Información</button>
+      </div>
+
+<!-- CAMIONETA CERRADA-->
+      <div class="auto cerrada">
+        <img src="https://www.salazarisrael.cl/_next/image?url=https%3A%2F%2Fcatalogo.gac-sa.cl%2Fassets%2Fimages%2Fvehiculos%2Fsalazarisrael%2Fpzsc27%2F20260512194802.BUGO5TNG%2Foverlays%2Fsrp_bg_srp_platform_15.jpg&w=3840&q=75" alt="Camioneta cerrada">
+        <h3>FORD EXPLORER 2022</h3>
+        <span class="etiqueta">Camioneta cerrada</span>
+        <p class="precio">$620,000 MXN</p>
+        <p>3 filas de asientos, motor EcoBoost y cajuela eléctrica.</p>
+        <button type="button" class="btn-negro" onclick="abrirInfo('FORD EXPLORER 2022', 'Camioneta cerrada', '$620,000 MXN', 'Espacio para 7 pasajeros, motor 2.3L Turbo EcoBoost, aire acondicionado de 3 zonas, cámara 360° y sensores de estacionamiento.')">Ver Información</button>
+      </div>
+
+      <div class="auto cerrada">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqlUeH8R0-9ctVX-5ZjgBSsft_egPpGaiPLf3WTQ1Mew&s" alt="Camioneta cerrada">
+        <h3>VOLKSWAGEN TAOS 2025</h3>
+        <span class="etiqueta">Camioneta cerrada</span>
+        <p class="precio">$620,000 MXN</p>
+        <p>Motor turbo eficiente, techo panorámico y pantalla táctil.</p>
+        <button type="button" class="btn-negro" onclick="abrirInfo('VOLKSWAGEN TAOS 2025', 'Camioneta cerrada', '$620,000 MXN', 'Motor 1.4L TSI Turbo, tablero digital, cargador inalámbrico, control crucero adaptativo y frenado autónomo de emergencia.')">Ver Información</button>
+      </div>
+
+      <div class="auto cerrada">
+        <img src="https://images.latamautos.com/thumbs/w/sm/ptx_migration_mexico/1762026/4806829/o_o/pt_4806829_1781720234929_507.jpg" alt="Camioneta cerrada">
+        <h3>GMC DENALI 2018</h3>
+        <span class="etiqueta">Camioneta cerrada</span>
+        <p class="precio">$620,000 MXN</p>
+        <p>Acabados de lujo en piel, motor V8 y suspensión suave.</p>
+        <button type="button" class="btn-negro" onclick="abrirInfo('GMC DENALI 2018', 'Camioneta cerrada', '$620,000 MXN', 'Motor V8 6.2L, interiores en piel perforada con calefacción, pantallas traseras de entretenimiento y estribos retráctiles.')">Ver Información</button>
+      </div>
+
+      <div class="auto cerrada">
+        <img src="https://i.blogs.es/0ab401/camionetas-3/500_333.jpeg" alt="Camioneta cerrada">
+        <h3>NISSAN X-TRAIL 2022</h3>
+        <span class="etiqueta">Camioneta cerrada</span>
+        <p class="precio">$620,000 MXN</p>
+        <p>Ideal para ciudad, bajo consumo de gasolina y buen espacio.</p>
+        <button type="button" class="btn-negro" onclick="abrirInfo('NISSAN KICKS 2022', 'Camioneta cerrada', '$620,000 MXN', 'Motor 1.6L de 4 cilindros muy económico, transmisión automática CVT, cámara de reversa y conectividad Apple CarPlay y Android Auto.')">Ver Información</button>
+      </div>
+
+      <!-- CAMIONETA ABIERTA-->
+      <div class="auto abierta">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQiRFrhMCCVboVXCT150kjpO8meVn8-CRpqfccTfeo8Aw&s0" alt="Camioneta abierta">
+        <h3>FORD LOBO 2023</h3>
+        <span class="etiqueta">Camioneta abierta</span>
+        <p class="precio">$800,000 MXN</p>
+        <p>Doble cabina amplia, tracción 4x4 y gran capacidad de arrastre.</p>
+        <button type="button" class="btn-negro" onclick="abrirInfo('FORD LOBO 2023', 'Camioneta abierta', '$800,000 MXN', 'Motor V6 EcoBoost Twin-Turbo, tracción 4x4 con bloqueo de diferencial, batea con cubierta protectora y tirón de arrastre.')">Ver Información</button>
+      </div>
+
+      <div class="auto abierta">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQleYZ5gS518GQqULanGKXcF7JhQTjmgWUHgCVlsd2lRA&s" alt="Camioneta abierta">
+        <h3>NISSAN FRONTIER 2023</h3>
+        <span class="etiqueta">Camioneta abierta</span>
+        <p class="precio">$500,000 MXN</p>
+        <p>Chasis reforzado para trabajo diario y doble cabina.</p>
+        <button type="button" class="btn-negro" onclick="abrirInfo('NISSAN FRONTIER 2023', 'Camioneta abierta', '$500,000 MXN', 'Motor 2.5L de 166 HP, capacidad de carga superior a 1 tonelada, ganchos de sujeción en batea y aire acondicionado.')">Ver Información</button>
+      </div>
+
+      <div class="auto abierta">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdLJQj7A_v4Psgy5PPgHc5r5QIaQF8f6lkkSCTEPQVlg&s=10" alt="Camioneta abierta">
+        <h3>TOYOTA TACOMA 2021</h3>
+        <span class="etiqueta">Camioneta abierta</span>
+        <p class="precio">$700,000 MXN</p>
+        <p>Suspensión todoterreno, motor V6 y alta durabilidad.</p>
+        <button type="button" class="btn-negro" onclick="abrirInfo('TOYOTA TACOMA 2021', 'Camioneta abierta', '$700,000 MXN', 'Motor V6 3.5L, suspensión reforzada para terracería, caja trasera con toma de corriente y cámara de reversa.')">Ver Información</button>
+      </div>
+
+      <div class="auto abierta">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpeYWY-uDcHSlq5HlzHHUngCZtxj46mh1u9eG_WUJ8EA&s=10" alt="Camioneta abierta">
+        <h3>CHEVROLET SILVERADO 2020</h3>
+        <span class="etiqueta">Camioneta abierta</span>
+        <p class="precio">$650,000 MXN</p>
+        <p>Motor V8 potente, batea larga y cabina confortable.</p>
+        <button type="button" class="btn-negro" onclick="abrirInfo('CHEVROLET SILVERADO 2020', 'Camioneta abierta', '$650,000 MXN', 'Motor V8 5.3L, transmisión automática, escalones laterales en defensa trasera y pantalla táctil con Bluetooth.')">Ver Información</button>
+      </div>
+
+      <!-- AUTO SEDAN -->
+      <div class="auto sedan">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSr07BuO7VoJovQdAjfoCgQFGib8F306cw9waYj54LdeA&s" alt="Sedán">
+        <h3>NISSAN SENTRA 2024</h3>
+        <span class="etiqueta">Sedán</span>
+        <p class="precio">$350,000 MXN</p>
+        <p>Diseño moderno, 6 bolsas de aire y excelente rendimiento.</p>
+        <button type="button" class="btn-negro" onclick="abrirInfo('NISSAN SENTRA 2024', 'Sedán', '$350,000 MXN', 'Motor 2.0L, transmisión automática CVT, alerta de colisión frontal, botón de encendido y rines de aluminio de 17 pulgadas.')">Ver Información</button>
+      </div>
+
+      <div class="auto sedan">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSoU4Qb0vWqFgqhVLXNdr4cym6T6EOapxMAS_tTPPCkEQ&s" alt="Sedán">
+        <h3>VOLKSWAGEN JETTA 2022</h3>
+        <span class="etiqueta">Sedán</span>
+        <p class="precio">$450,000 MXN</p>
+        <p>Motor 1.4L Turbo, cajuela muy amplia y manejo estable.</p>
+        <button type="button" class="btn-negro" onclick="abrirInfo('VOLKSWAGEN JETTA 2022', 'Sedán', '$450,000 MXN', 'Motor 1.4L TSI Turbo de 150 HP, transmisión Tiptronic de 6 velocidades, cajuela de 510 litros y aire acondicionado automático.')">Ver Información</button>
+      </div>
+
+      <div class="auto sedan">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsF6E3P51EuZ1k3zJQDwrnuCe-gJ4V5WrEdJmxME8YbQ&s=10" alt="Sedán">
+        <h3>NISSAN VERSA 2024</h3>
+        <span class="etiqueta">Sedán</span>
+        <p class="precio">$250,000 MXN</p>
+        <p>Bajo mantenimiento, espacioso por dentro y muy ahorrador.</p>
+        <button type="button" class="btn-negro" onclick="abrirInfo('NISSAN VERSA 2024', 'Sedán', '$250,000 MXN', 'Motor 1.6L de 118 HP, frenos ABS, control de estabilidad, pantalla de 7 pulgadas y excelente rendimiento en ciudad.')">Ver Información</button>
+      </div>
+
+      <div class="auto sedan">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUVqMzAC-hpa1PpsTlaJOChuwuKz8Rin3ZHxP0gw7nqg&s" alt="Sedán">
+        <h3>CHEVROLET AVEO 2024</h3>
+        <span class="etiqueta">Sedán</span>
+        <p class="precio">$200,000 MXN</p>
+        <p>Práctico para uso diario, económico y cómodo.</p>
+        <button type="button" class="btn-negro" onclick="abrirInfo('CHEVROLET AVEO 2024', 'Sedán', '$200,000 MXN', 'Motor 1.5L de 4 cilindros, 6 bolsas de aire, cámara y sensores de reversa, vidrios eléctricos y cajuela amplia.')">Ver Información</button>
+      </div>
+
+ <!-- AUTO HAT BACK -->
+      <div class="auto hatchback">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTDLeV1naODhlebL-Go1a2aHU2Xjt8N0RqorTL-NsAFw&s" alt="Hatchback">
+        <h3>KIA K3 2022</h3>
+        <span class="etiqueta">Hatchback</span>
+        <p class="precio">$200,000 MXN</p>
+        <p>Estilo juvenil, buena altura al piso y bien equipado.</p>
+        <button type="button" class="btn-negro" onclick="abrirInfo('KIA K3 2022', 'Hatchback', '200,000 MXN', 'Motor 1.6L, transmisión automática, pantalla panorámica táctil, cámara de visión trasera y rines bitono.')">Ver Información</button>
+      </div>
+
+      <div class="auto hatchback">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjTvptZHDAi3gEMcmEi2z789-VFKo9HoDg_ytLpGpBJg&s" alt="Hatchback">
+        <h3>NISSAN MARCH 2023</h3>
+        <span class="etiqueta">Hatchback</span>
+        <p class="precio">$150,000 MXN</p>
+        <p>Compacto, ágil para el tráfico y muy fácil de estacionar.</p>
+        <button type="button" class="btn-negro" onclick="abrirInfo('NISSAN MARCH 1 2023', 'Hatchback', '$150,000 MXN', 'Motor 1.6L de 106 HP, dirección eléctrica suave, aire acondicionado, 6 bolsas de aire y bajo consumo de combustible.')">Ver Información</button>
+      </div>
+
+      <div class="auto hatchback">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRC7ydKeo6kKQUxN2b9aNuPSzWOtR-pIIJ-pKc69H14qA&s" alt="Hatchback">
+        <h3>SEAT IBIZA 2021</h3>
+        <span class="etiqueta">Hatchback</span>
+        <p class="precio">$250,000 MXN</p>
+        <p>Manejo dinámico, iluminación LED y acabados deportivos.</p>
+        <button type="button" class="btn-negro" onclick="abrirInfo('SEAT LEON 2021', 'Hatchback', '$250,000 MXN', 'Motor 1.4L Turbo de 150 HP, transmisión automática DSG, quemacocos panorámico, faros Full LED y tablero digital.')">Ver Información</button>
+      </div>
+
+      <div class="auto hatchback">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQs_OAe0DHjLm1sJ0jZs8PUpzoCnndXtoFHGG4mAwPzQ&s" alt="Hatchback">
+        <h3>SUSUKI SWIFT 2024</h3>
+        <span class="etiqueta">Hatchback</span>
+        <p class="precio">$200,000 MXN</p>
+        <p>Ligero, económico de mantener y ideal para ciudad.</p>
+        <button type="button" class="btn-negro" onclick="abrirInfo('SUSKI Z1 2024', 'Hatchback', '$200,000 MXN', 'Motor 1.2L de alto rendimiento (hasta 20 km/l), pantalla táctil con Android Auto/CarPlay y diseño compacto.')">Ver Información</button>
+      </div>
+
+    </div>
+  </section>
+<div class="contenedor-cita-mapa">
+
+  <!-- Columna izquierda: formulario de agendar cita -->
+  <div class="columna-cita">
+    <section id="contacto" class="caja fondo-gris">
+      <h2>AGENDA UNA CITA CON NOSOTROS PRESENCIALMENTE</h2>
+      <p class="sub">Escribe tus datos y dinos qué tipo de auto te interesa, para un mejor asesoramiento.</p>
+
+      <div class="tarjeta-form">
+        <label>Nombre completo:</label>
+        <input type="text" id="campo-nombre" placeholder="Escribe tu nombre">
+
+        <label>Telefono:</label>
+        <input type="number" id="campo-telefono" placeholder="Escribe tu numero">
+
+        <label>Correo electrónico:</label>
+        <input type="email" id="campo-correo" placeholder="@gmail.com">
+
+        <label>Tipo de auto de interés:</label>
+        <select id="campo-tipo">
+          <option value="Deportivo">Deportivo</option>
+          <option value="Camioneta cerrada">Camioneta cerrada</option>
+          <option value="Camioneta abierta">Camioneta abierta</option>
+          <option value="Sedán">Sedán</option>
+          <option value="Hatchback">Hatchback</option>
+          <option value="Aún no sé">Aún nose</option>
+        </select>
+
+        <label>Fecha de la cita:</label>
+        <input type="date" id="campo-fecha">
+
+        <label>Hora de la cita:</label>
+        <input type="time" id="campo-hora">
+
+        <button type="button" class="btn-rojo" onclick="enviarDatos()">Enviar solicitud</button>
+      </div>
+    </section>
+  </div>
+
+
+  <!-- Columna derecha: dirección y Google Maps -->
+  <div class="columna-mapa">
+    <h3>Nuestra ubicación</h3>
+    <p><strong>Dirección:</strong> Blvd. Guadalupe Hinojosa de Murat 1100, 71248 San Raymundo Jalpan, Oax.</p>
+    <p><strong>Horario:</strong> Lunes a Sábado de 9:00 a.m. a 6:00 p.m.</p>
+
+    <div class="marco-mapa">
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d27861.459850207128!2d-96.79058642568359!3d16.9966996!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85c722bc8c9b7e27%3A0xab4c6dbb0bdf4662!2sUniversidad%20An%C3%A1huac%20Oaxaca!5e1!3m2!1ses-419!2smx!4v1796314994413!5m2!1ses-419!2smx" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
+        width="100%"
+        height="300"
+        style="border:0;"
+        allowfullscreen=""
+        loading="lazy">
+      </iframe>
+    </div>
+  </div>
+
+</div>
+
+<!-- Tarjetita emergente de información -->
+<div id="caja-info" class="fondo-info">
+  <div class="tarjetita-info">
+    <h3 id="titulo-info"></h3>
+    <span id="tipo-info" class="etiqueta"></span>
+    <p id="precio-info" class="precio"></p>
+    <p id="detalle-info"></p>
+    <button type="button" class="btn-rojo" onclick="irAFormulario()">Apartar</button>
+    <button type="button" class="btn-negro" onclick="cerrarInfo()">Cerrar</button>
+  </div>
+</div>
+
+<!-- Tarjetita emergente de confirmación -->
+<div id="caja-gracias" class="fondo-info">
+  <div class="tarjetita-info">
+    <h3>¡Solicitud enviada!</h3>
+    <p id="texto-gracias" class="texto-verde"></p>
+    <p id="datos-gracias" class="sub"></p>
+    <button type="button" class="btn-negro" onclick="cerrarGracias()">Aceptar</button>
+  </div>
+</div>
+
+
+  <!-- Otras formas de contactarnos a la derecha -->
+  <div class="caja-redes">
+    <a class="boton-red" href="https://wa.me/5219516151427?text=Hola%20AUTOMORUIZ%2C%20quiero%20informacion%20de%20un%20auto" target="_blank">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgFW8M1MEbR38xZVXH6AgyurlUG7jv4hHbNA9dGzbWQQ&s=10" alt="WhatsApp">
+    </a>
+    <a class="boton-red" href="https://www.instagram.com/alerzz.pr?utm_source=qr&knvt=aTE3dzl1cjZxZzBm" target="_blank">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQx9iCnoWNr47HoCH-oba-jF9imvwKUoq_DAPm7ohNBxQ&s=10" alt="Instagram">
+    </a>
+    <a class="boton-red" href="https://www.facebook.com/share/1Cfws3V6uq/" target="_blank">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQc0F8TWtby3-uzG8NdZpfVWPWRrBfq6b3D5IhlpwwjQA&s=10" alt="Facebook">
+    </a>
+  </div>
+
+  <footer>
+    <p>AUTOMORUIZ &copy; 2026</p>
+  </footer>
+  
+  <script src="javaAutos.js"></script>
+</body>
+</html>

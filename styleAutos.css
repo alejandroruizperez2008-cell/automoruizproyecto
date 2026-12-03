@@ -1,0 +1,346 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  color: #222222;
+  background-color: #ffffff;
+}
+
+.texto-rojo {
+  color: #dc2626;
+}
+
+/* Barra superior */
+.menu-arriba {
+  background-color: #111111;
+  color: #ffffff;
+  padding: 15px 5%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.menu-arriba a {
+  color: #ffffff;
+  text-decoration: none;
+  margin-left: 15px;
+  font-size: 14px;
+}
+
+.menu-arriba a:hover {
+  color: #e11d48;
+}
+
+/* Portada */
+.portada {
+  background-color: #1f2937;
+  color: #ffffff;
+  padding: 45px 5%;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+  align-items: center;
+}
+
+.texto-portada {
+  flex: 1 1 300px;
+}
+
+.texto-portada h1 {
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+
+.texto-portada p {
+  margin-bottom: 20px;
+  color: #d1d5db;
+}
+
+.foto-portada {
+  flex: 1 1 350px;
+}
+
+.foto-portada img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 5px;
+}
+
+/* Botones */
+.btn-rojo {
+  display: inline-block;
+  background-color: #dc2626;
+  color: #ffffff;
+  padding: 10px 18px;
+  text-decoration: none;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.btn-rojo:hover {
+  background-color: #b91c1c;
+}
+
+.btn-negro {
+  background-color: #111111;
+  color: #ffffff;
+  padding: 8px 14px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-top: 10px;
+  width: 100%;
+}
+
+.btn-negro:hover {
+  background-color: #374151;
+}
+
+/* Secciones */
+.caja {
+  padding: 45px 5%;
+}
+
+.fondo-gris {
+  background-color: #f3f4f6;
+}
+
+.sub {
+  color: #555555;
+  margin-top: 5px;
+  margin-bottom: 20px;
+}
+
+/* Filtros */
+.botones-filtro {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 25px;
+}
+
+.botones-filtro button {
+  padding: 8px 14px;
+  border: 1px solid #cccccc;
+  background-color: #ffffff;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.botones-filtro button:hover {
+  background-color: #111111;
+  color: #ffffff;
+}
+
+/* Tarjetas */
+.lista-autos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.auto {
+  border: 1px solid #dddddd;
+  border-radius: 5px;
+  padding: 15px;
+  background-color: #ffffff;
+}
+
+.auto img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 4px;
+  margin-bottom: 10px;
+}
+
+.etiqueta {
+  display: inline-block;
+  background-color: #e5e7eb;
+  font-size: 12px;
+  padding: 3px 8px;
+  border-radius: 3px;
+  margin: 4px 0;
+}
+
+.precio {
+  color: #dc2626;
+  font-weight: bold;
+  margin: 6px 0;
+}
+
+/* Formulario */
+.tarjeta-form {
+  background-color: #ffffff;
+  padding: 25px;
+  border-radius: 5px;
+  border: 1px solid #dddddd;
+  max-width: 450px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.tarjeta-form input,
+.tarjeta-form select {
+  padding: 9px;
+  border: 1px solid #bbbbbb;
+  border-radius: 4px;
+}
+
+.texto-verde {
+  color: #15803d;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+footer {
+  background-color: #111111;
+  color: #9ca3af;
+  text-align: center;
+  padding: 15px;
+  font-size: 13px;
+}
+
+/* Tarjetita emergente */
+.fondo-info {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.6);
+  justify-content: center;
+  align-items: center;
+}
+
+.tarjetita-info {
+  background-color: #ffffff;
+  padding: 25px;
+  border-radius: 6px;
+  width: 90%;
+  max-width: 400px;
+}
+
+.tarjetita-info .btn-rojo {
+  width: 100%;
+  margin-top: 15px;
+  text-align: center;
+}
+
+.tarjetita-info .sub {
+  margin-top: 8px;
+  margin-bottom: 10px;
+}
+
+/* Botones de contacto a la derecha */
+/* Caja flotante en fila */
+.caja-redes {
+  position: fixed;
+  right: 15px;
+  bottom: 20px;
+  background-color: #ffffff;
+  border: 1px solid #cccccc;
+  border-radius: 5px;
+  padding: 8px;
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Tamaño de cada cuadrito */
+.boton-red {
+  width: 65px;
+  height: 55px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  color: #ffffff;
+  padding: 7px 12px;
+  border-radius: 5px;
+  font-size: 13px;
+  font-weight: bold;
+  text-align: center;
+}
+
+/* Ajuste de la imagen dentro del cuadrito */
+.boton-red img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.titulo-redes {
+  font-size: 12px;
+  font-weight: bold;
+  text-align: center;
+  color: #111111;
+}
+
+/* Contenedor con fondo gris por fuera: cita a la izquierda y mapa a la derecha */
+.contenedor-cita-mapa {
+  background-color: #f3f4f6;
+  padding: 35px 5%;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  align-items: stretch;
+}
+
+.columna-cita,
+.columna-mapa {
+  flex: 1;
+  min-width: 300px;
+  background-color: #ffffff;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  padding: 20px;
+}
+
+/* Quita el gris interno y el ancho limitado de tarjeta-form para que llene su columna */
+.columna-cita .caja,
+.columna-cita .fondo-gris {
+  background-color: transparent;
+  padding: 0;
+}
+
+.columna-cita .tarjeta-form {
+  background-color: transparent;
+  border: none;
+  padding: 0;
+  max-width: 100%;
+}
+
+.columna-mapa h3 {
+  margin-bottom: 10px;
+  color: #111111;
+}
+
+.columna-mapa p {
+  font-size: 14px;
+  color: #333333;
+  margin-bottom: 8px;
+}
+
+.marco-mapa {
+  margin-top: 12px;
+  border-radius: 6px;
+  overflow: hidden;
+  border: 1px solid #cccccc;
+}

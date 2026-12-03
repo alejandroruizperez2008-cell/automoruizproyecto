@@ -1,0 +1,19 @@
+DOCUMENTACION DEL PROYECTO AUTOMORUIZ
+
+Proyecto: Sitio web para la agencia de autos AUTOMORUIZ en Oaxaca.
+Archivos principales: index.html, styleAutos.css y javaAutos.js.
+
+Estructura y funciones de la pagina:
+- Barra superior de navegacion con enlaces a inicio, autos y contacto, ademas de una portada principal con imagen y boton hacia el catalogo.
+- Catalogo de vehiculos con botones para filtrar por categoria (Deportivo, Camioneta cerrada, Camioneta abierta, Sedan y Hatchback).
+- Tarjetas de autos con imagen, categoria, precio, detalles adicionales y opcion para apartar directamente desde el formulario.
+- Seccion de contacto dividida en dos columnas sobre fondo gris: a la izquierda el formulario para agendar una cita presencial (nombre, telefono, correo, tipo de auto, fecha y hora) con mensaje de confirmacion, y a la derecha la direccion en Oaxaca (zona Universidad Anahuac Oaxaca), horario de atencion y mapa de ubicacion.
+- Barra flotante en fila en la esquina inferior derecha con enlaces directos a WhatsApp, Instagram y Facebook.
+
+Tecnologias utilizadas:
+- HTML para la estructura de las secciones, tarjetas, formulario y mapa.
+- CSS para el diseno visual, cuadricula del catalogo, columnas con flexbox y botones flotantes.
+- JavaScript para filtrar los autos por categoria, abrir y cerrar ventanas de informacion y validar el envio de citas.
+
+Publicacion:
+- Codigo alojado en GitHub y sitio publicado en Netlify.
